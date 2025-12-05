@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-task-6-router-task/static/css/main.f70ca92a.css",
+    "main.js": "/react-task-6-router-task/static/js/main.a5ae7ac2.js",
+    "index.html": "/react-task-6-router-task/index.html",
+    "main.f70ca92a.css.map": "/react-task-6-router-task/static/css/main.f70ca92a.css.map",
+    "main.a5ae7ac2.js.map": "/react-task-6-router-task/static/js/main.a5ae7ac2.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f70ca92a.css",
+    "static/js/main.a5ae7ac2.js"
+  ]
+}
